@@ -12,3 +12,6 @@ black
 flake8 
 bandit
 pytest
+streamlit
+requests
+mlflow==3.18.0

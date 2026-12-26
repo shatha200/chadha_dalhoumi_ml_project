@@ -20,3 +20,7 @@ __pycache__/
 .ipynb_checkpoints/
 nohup.out
 *.log
+mlflow.db
+mlruns/
+mlartifacts/
+mlflow.log
